@@ -72,4 +72,4 @@ git push origin main
 Proyecto desarrollado aplicando conceptos de Big Data, Python y bases
 de datos NoSQL.
 Frank Ernesto Chavez Linares
-Fecha: 13.10.2025
+Fecha: 13.10.2025Descripción General del Proyecto Banco Digital
